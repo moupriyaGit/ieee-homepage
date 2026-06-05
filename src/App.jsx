@@ -1,13 +1,13 @@
 import React from 'react'
 import Nav from './Comp/Nav'
 import Carousel from './Comp/Carousel'
-import About from './Comp/About';
-import AboutUs from './Comp/AboutUs';
 import Highlights from './Comp/High';
 import High from './Comp/High';
 import Bridge from './Comp/Bridge';
 import Collab from './Comp/Collab';
 import Footer from './Comp/Footer';
+import About from './Comp/About';
+
 
 const App = () => {
 
@@ -62,7 +62,6 @@ const App = () => {
      <Nav />
      <Carousel events={events} />
      <About />
-     <AboutUs />
      <Bridge />
      <High />
      <Collab />

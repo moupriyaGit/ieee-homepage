@@ -2,7 +2,7 @@ import React from "react";
 
 function Footer() {
   return (
-    <footer className="bg-orange-100 py-12 px-6">
+    <footer className="bg-blue-800 py-12 px-6">
       <div className="max-w-6xl mx-auto">
 
         <div className="grid md:grid-cols-3 gap-10">
@@ -14,7 +14,7 @@ function Footer() {
               className="h-14 mb-4"
             />
 
-            <p className="text-gray-800 leading-relaxed">
+            <p className="text-white leading-relaxed">
               IEEE NIT Durgapur is committed to fostering innovation,
               technical excellence, and professional growth through
               events, workshops, and collaborative initiatives.
@@ -22,11 +22,11 @@ function Footer() {
           </div>
 
           <div>
-            <h3 className="text-xl font-bold text-red-800 mb-4">
+            <h3 className="text-xl font-bold text-white mb-4">
               Quick Links
             </h3>
 
-            <ul className="space-y-2 text-gray-700">
+            <ul className="space-y-2 text-gray-200">
               <li>About IEEE</li>
               <li>Events</li>
               <li>Collaborations</li>
@@ -35,11 +35,11 @@ function Footer() {
           </div>
 
           <div>
-            <h3 className="text-xl font-bold text-red-800 mb-4">
+            <h3 className="text-xl font-bold text-white mb-4">
               Connect
             </h3>
 
-            <div className="space-y-2 text-gray-700">
+            <div className="space-y-2 text-gray-200">
               <p>ieee@nitdgp.ac.in</p>
               <p>Instagram</p>
               <p>LinkedIn</p>
@@ -49,8 +49,8 @@ function Footer() {
 
         </div>
 
-        <div className="border-t border-red-800 mt-10 pt-6 text-center">
-          <p className="text-gray-600">
+        <div className="border-t border-blue-800 mt-10 pt-6 text-center">
+          <p className="text-gray-200">
             © 2026 IEEE NIT Durgapur. All Rights Reserved.
           </p>
         </div>
